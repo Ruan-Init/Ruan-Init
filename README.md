@@ -42,8 +42,8 @@ I'm a Front-End Developer from Brasília, Brazil, focused on building clean, res
 
 ## 📊 GitHub Stats
 
-![Ruan's GitHub stats](https://github-readme-stats.vercel.app/api?username=Ruan-Init&show_icons=true&theme=tokyonight&count_private=false)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ruan-Init&layout=compact&theme=tokyonight)
+![Ruan's GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ruan-Init&theme=tokyonight)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ruan-Init&theme=tokyonight)
 
 ## 📫 Connect with me
 
